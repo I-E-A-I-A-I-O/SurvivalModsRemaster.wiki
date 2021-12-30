@@ -33,6 +33,12 @@ These are pretty much self explanatory:
 "CUSTOM_BEAST_M",
 "CUSTOM_SNOWBIGFOOT_M"
 
+### Name explanation
+
+- **"CUSTOM_"** : This is how the script identifies the model name as a custom MP Freemode model
+- **"_ NAME _"** : This is the name of the outfit, if it's not defined in the script, a default MP Freemode ped will spawn. The letter "H" at the beginning of some of the model names, stands for "Hardcore". They are like their normal counterpart, except the masks used for this model are ugly, they look "menacing". These are intended to be used in high waves (wave 7 and upwards), to make the enemies seem more "scary".
+- **"_M" and "_F"**: This is the gender of the model. _M will tell the script to create a MP Freemode male and _F a MP Freemode female
+
 These can be used to spawn MP Freemode peds in any of those custom outfits, like:
 
 ![](https://i.imgur.com/b8EVtdb.png)
